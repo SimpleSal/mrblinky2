@@ -1,0 +1,139 @@
+------------------------------------------
+
+   This file believes that this file is:    README  in the mrblinky2 repository root.
+
+------------------------------------------
+
+=====================
+
+TruSoft Computing LLC
+
+ S~S  README metadata: "Mr Blinky 2: AC-switching Light Controller" software.
+
+=====================
+
+  S~S The Elevator Pitch (a terrible example, way too long...)
+
+------------------------------------------
+
+    Strings of lights built using LEDs are easily powerable and switchable by 110 AC power.
+
+    An interest in switching lights resulted in software that included a complex timekeeping
+    solution for controlling the rate that the sequence of pulses occured at (beats per
+    minute), as well as the place and length of each pulse within each pulse's existence.
+    A light blinking once a second must be off for part of the second to be seen as blinking.
+
+    Mr. Blinky2 made the author realize that the timekeeping solution was not scalable or generic.
+
+    This repo contains software that was not abandoned, as demonstrated by the pattern sequence
+    being updated year-to-year as decorations changed.  Aside from that, it was just not touched.
+
+    An example use of this software could be to modify the AC switch action (a GPIO access on DUE)
+    to instead affect a plotter (Ascii string to the IDE).   The only dependency on the DUE
+    platform is the set of GPIOs selected and connected out to the AC switching daughterboard.
+
+    This is an example of exporting a digital or virtual signal out to the human's context.
+
+------------------------------------------
+
+=====================
+
+ S~S Every thing has a beginning.  MrBlinky2 is the origin story in the mythology of SimpleSal.
+
+------------------------------------------
+
+ A software developer working on several projects over Time will probably find each project
+ has common characteristics.  Experience with those characteristics is why they got the jobs.
+
+ The MrBlinky2 software became more complex over Time; changes caused unpredictable results.
+
+ Any specific complex solution that solves one problem well is going to be limited to that problem.
+
+ The developer applied a lifetime of software development in an analysis of what portions of the
+ software were useful to any application versus what portions were part of the application itself.
+
+ Realization:
+     In MrBlinky2's algorithms, the perception of Time is the key determinant of action.
+
+ Conclusion:
+    At the root of most algorithms executed by humans and computers, the perception of Time is key.
+
+ Reaction:
+    SimpleSal is software that allows the user to perceive and manage Time within any application.
+
+ SimpleSal, a signal algorithm laboratory:
+   Signaling software, software causing autonomous things to move data, uses Time values and Time
+   variables to make decisions, just as the software uses a retry counter to track packet status.
+
+------------------------------------------
+
+=====================
+
+ S~S Information published by TSC LLC outside the repo's human metadata AND repo metadata.
+
+------------------------------------------
+
+    This text is not-clickable information about the free SimpleSal ecosystem of code and documents.
+
+    The site includes pretty documents with colorful drawings constructed from circles and arrows.
+
+        Also, videos showing the effect of the annotated software being shown alongside the effect.
+
+    simplesal.substack.com          user "simplesal" on site "substack.com"
+
+------------------------------------------
+
+=====================
+
+ S~S This Repository
+
+------------------------------------------
+
+ S~S  What is the purpose of the software in this repository?
+
+    * Support SimpleSal ecosystem educational goals by providing free software source code.
+    * Demonstrate the "end of the road" that results from specific solutions to common problems.
+    * Provide a concrete example that can be used for comparisons to SimpleSal-based software.
+
+------------------------------------------
+
+ S~S  What are the contents of this repository?
+
+   * the software files that will build, within the Arduino IDE, a version of TSC LLC software.
+   * Within the source files are detailed descriptions of the Arduino DUE and the AC switcher.
+   * The files can alternatively be configured to run on a Arduino Uno R4 with no AC switcher.
+
+------------------------------------------
+
+ S~S  What happens in my workspace as a result of interacting with this repository?
+
+  * The instance in the workspace contains a copy of 'the contents of the managed object'.
+        In this case, the managed object is the Arduino-style directory with the software.
+
+  * 'the contents' are placed into a directory with the name required by Arduino:
+
+        the directory ".\mrblinky2"
+          contains the "mrblinky2.ino" software file,
+            with additional software relating to the pulse sequence and the platform's sensors.
+
+
+     mrblinky2.ino      12/04/2022  05:07 AM   software controlling strings of lights
+
+     channels.h         11/29/2022  08:28 PM   map the GPIO pin of a processor to a light string
+     sensors.h          01/06/2022  04:20 AM   software reading an analog-to-digital sound sensor
+
+     sequence_def.h     12/06/2022  09:14 AM   a sequence is a pattern of bits selecting strings
+     sequence_my.h      12/06/2022  06:06 PM      the pattern of bits in use this build
+     sequence_rw.h      01/06/2022  04:20 AM      a placeholder for an idea: read in the pattern
+
+     random_funcs.h     01/06/2022  04:20 AM   generates a random pattern of bits
+
+  * a retrieval from a repo database will probably include the human metadata files with the
+    mrblinky2 directory.  This may collide with conventions from the 1900's for experienced users.
+
+------------------------------------------
+
+=====================
+
+ Copyright (c) 2026  TruSoft Computing LLC.  All Rights Reserved.
+

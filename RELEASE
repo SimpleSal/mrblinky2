@@ -1,0 +1,66 @@
+------------------------------------------
+
+   This file believes that this file is:    RELEASE   in the mrblinky2 repository root.
+
+------------------------------------------
+
+=====================
+
+TruSoft Computing LLC
+
+ S~S  RELEASE metadata: "Mr Blinky 2: AC-switching Light Controller" software.
+
+=====================
+
+ S~S Changes to a repository have been published by SimpleSal
+
+------------------------------------------
+
+ S~S  Release notes version 260120: mrblinky2 repository activity: create the repository
+
+ GitHub username            simplesal
+
+   repository               mrblinky2
+
+     branch                 main-mrblinky2
+
+       label on branch      release-260120
+
+ Date of Publishment        January 20, 2026
+
+ TSC LLC Version Identifier 260120
+
+ Human version Identifier   v0.9a
+
+------------------------------------------
+
+    Instantiate the repository version control database from file system version control database.
+
+    The complete collection of software files as defined by README are included in this release.
+
+    This collection of Arduino-based software source files were developed by TSC LLC from scratch.
+
+------------------------------------------
+
+ Descriptions of changes made over Time from source file version/content information:
+
+ * 2020/10/28       working prototype
+ * 2020/11/02       todo list added
+ * 2020/11/16       cleaned up sequence transition
+ * 2021/12/20       reorganize specific algorithms into generic algorithms: moving average, tracking
+ * 2021/12/21       rewrite to drive assembled christmas tree lights: jitter, duration
+ * 2021/12/28       solid working version except percentages not there yet
+ * 2022/01/06       completed cycles of sequences and percentage active, moving average for sounds
+ * 2022/01/06       modifications halted
+
+------------------------------------------
+
+=====================
+
+ Copyright (c) 2026  TruSoft Computing LLC.  All Rights Reserved.
+
+
+
+
+
+
