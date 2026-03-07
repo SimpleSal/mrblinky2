@@ -1,6 +1,8 @@
 ------------------------------------------
 
-   This file believes that this file is:    README  in the mrblinky2 repository root.
+   This file thinks it is:    README  in the SimpleSal/mrblinky2 repository human metadata.
+
+   The managed object, for TSC LLC repos, is a directory in the repo root (i.e., rr\mrblinky2\).
 
 ------------------------------------------
 
@@ -112,7 +114,7 @@ TruSoft Computing LLC
 
   * 'the contents' are placed into a directory with the name required by Arduino:
 
-        the directory ".\mrblinky2"
+        the directory "rr\mrblinky2"
           contains the "mrblinky2.ino" software file,
             with additional software relating to the pulse sequence and the platform's sensors.
 
